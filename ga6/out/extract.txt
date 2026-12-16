@@ -1,0 +1,1 @@
+Extracted from page.html/script data: parsed point buckets from the chart page opened from GA6, then converted with the page's own canvas formula value = 310 - bucket*13.
