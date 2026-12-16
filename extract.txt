@@ -1,0 +1,1 @@
+Extraction used the page HTML in ga6/chart_20261216_213031/page.html. The chart data is embedded directly in the module script as JSON with label, bucket, and image fields. Revenue is encoded by bucket * 5000, which matches the chart's y-position logic (310 - bucket*13) and the per-point tooltip image. D01..D12 were read directly from that embedded data.
