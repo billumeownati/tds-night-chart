@@ -1,3 +1,3 @@
-This contains the extracted values for the chart page opened from GA6.
-The chart data was embedded inline in the page HTML script, not fetched from a CSV.
-I read the points array and converted each bucket to dollars using the chart's own scaling logic.
+This report extracts the exact daily revenue values from the chart page opened from GA6.
+The page’s inline script includes the full data for D01-D12 as bucket values; revenue is bucket × 5000.
+I cross-checked by interacting with the chart and reading the tooltip image source for selected points.

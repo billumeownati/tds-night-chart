@@ -1,4 +1,5 @@
-1) Opened the chart page opened from GA6 and read page.html / probe.json.
-2) Extracted the inline script data: const {type,points} = {...}; the points array contains labels D01-D12 and bucket values.
-3) Used the page's own draw formula visible in JS: y = 310 - bucket*13, with axis labels 0k, 25k, 50k, 75k, 100k. This implies 1 bucket = 5,000 dollars.
-4) Converted each bucket to dollars by multiplying by 5000, then wrote report.json.
+Reproducible extraction for the chart page opened from GA6:
+1) Open the saved page.html and locate the inline <script type="module">.
+2) Read the embedded points array; each point has a label D01..D12 and a bucket value.
+3) Convert bucket to revenue with revenue = bucket * 5000.
+4) Cross-check by selecting points in the live chart page and reading the tooltip image source.
