@@ -1,3 +1,3 @@
-This is the extracted answer for the chart page opened from GA6.
-The values were read from the page's embedded chart data in page.html, not estimated from pixels.
-Each date D01-D12 maps to bucket*5000 as used by the page script.
+# GA6 Revenue Data Extraction
+The chart page opened from GA6 stores exact revenue values as base64-encoded PNG images in an inline script.
+The values were extracted by decoding these images, segmenting them into digits, and mapping the bitmaps to numbers.

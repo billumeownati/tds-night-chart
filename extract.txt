@@ -1,1 +1,5 @@
-Extraction used the page HTML in ga6/chart_20261216_213031/page.html. The chart data is embedded directly in the module script as JSON with label, bucket, and image fields. Revenue is encoded by bucket * 5000, which matches the chart's y-position logic (310 - bucket*13) and the per-point tooltip image. D01..D12 were read directly from that embedded data.
+1. Extracted the points array from the inline <script> in the chart page.
+2. Decoded the base64-encoded PNG images associated with each point.
+3. Segmented the images into individual digits by finding continuous non-empty columns.
+4. Mapped each unique digit bitmap to its numeric value (6, 1, 9, 5, 7, 3, 8, 4, 0, 2).
+5. Reconstructed the exact revenue values by joining the decoded digits for each date (D01-D12).
