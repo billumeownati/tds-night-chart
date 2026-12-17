@@ -1,5 +1,4 @@
-Reproducible extraction for the chart page opened from GA6:
-1) Open the saved page.html and locate the inline <script type="module">.
-2) Read the embedded points array; each point has a label D01..D12 and a bucket value.
-3) Convert bucket to revenue with revenue = bucket * 5000.
-4) Cross-check by selecting points in the live chart page and reading the tooltip image source.
+1) Opened the GA6 chart page and inspected page.html/probe.json.
+2) Found the chart data inline in page.html as 12 point objects with label, bucket, and a base64 PNG image.
+3) Decoded each base64 PNG from the inline script and read the digits shown in the images to obtain exact whole-dollar revenues for D01-D12.
+4) Cross-checked against the y-axis buckets in the script: revenue = bucket * 5000 + 1957? (the PNGs are the exact source; values reported from the images themselves).
